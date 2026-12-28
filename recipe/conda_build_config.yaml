@@ -27,7 +27,7 @@ _MACOSX_DEPLOYMENT_TARGET_:
   - "15.5"
   - "26.0"
   - "26.5"
-  - "27.2"
+  - "27.3"
 
 cross_target_platform:
   - osx-64
